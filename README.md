@@ -44,8 +44,8 @@ I'm starting a new project in the fall around effectively leveraging AI and AI-e
 
 ## Recent Focus Repo activity
 
- - 2026-11-12: [The-Focus-AI/.github](https://github.com/The-Focus-AI/.github) - 
  - 2026-12-01: [The-Focus-AI/standards](https://github.com/The-Focus-AI/standards) - The issuing authority for a fleet of agents — numbered, citable standards, guides, notes, decisions and skills, where rendering is the conformance check.
+ - 2026-11-12: [The-Focus-AI/.github](https://github.com/The-Focus-AI/.github) - 
  - 2026-11-10: [The-Focus-AI/umwelten](https://github.com/The-Focus-AI/umwelten) - CLI tool for evaluating and comparing AI models across Google, Ollama, OpenRouter, LM Studio, LlamaBarn, and GitHub Models. Features robust error handling, cost tracking, memory-augmented chat, and dynamic test coverage.
  - 2026-12-02: [The-Focus-AI/umwelten-browser-use](https://github.com/The-Focus-AI/umwelten-browser-use) - 
  - 2026-12-03: [The-Focus-AI/harness-bench](https://github.com/The-Focus-AI/harness-bench) - Local workbench for building/tuning llama.cpp (Metal) and benchmarking Hugging Face harness-hub models & RL adapters across coding agent harnesses (pi, OpenCode, Claude Code, Hermes)
@@ -59,6 +59,7 @@ I'm starting a new project in the fall around effectively leveraging AI and AI-e
 
 ## Recent Repo activity
 
+ - 2026-12-05: [wschenk/utv](https://github.com/wschenk/utv) - SCHENK Mk 5 — Weld-free, bolt-together 48V electric UTV (build123d CAD, 36 SendCutSend STEPs, CalculiX FEA, cut sheets, assembly manual & brochure)
  - 2026-09-11: [wschenk/dotfiles](https://github.com/wschenk/dotfiles) - 
  - 2026-07-09: [wschenk/willschenk.com](https://github.com/wschenk/willschenk.com) - My website, which is mainly labnotes of me playing around with things.
  - 2026-08-08: [wschenk/crepusculardiphthong.com](https://github.com/wschenk/crepusculardiphthong.com) - crepusculardiphthong.com
@@ -69,7 +70,6 @@ I'm starting a new project in the fall around effectively leveraging AI and AI-e
  - 2025-02-10: [wschenk/components](https://github.com/wschenk/components) - Manage your shadcn components
  - 2025-02-08: [wschenk/send-email](https://github.com/wschenk/send-email) - supabase function for auth hook email replacement
  - 2025-01-17: [wschenk/roadtrip](https://github.com/wschenk/roadtrip) - Plan an ev road trip and look for chargers and food along the way
- - 2024-09-12: [wschenk/quick_slides](https://github.com/wschenk/quick_slides) - Throw together some quick slides
 
 
 ![example workflow](https://github.com/wschenk/wschenk/actions/workflows/build.yml/badge.svg)
