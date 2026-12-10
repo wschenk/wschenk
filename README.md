@@ -22,6 +22,7 @@ I'm also the cofounder of [Tezlab](https://tezlabapp.com) which is a mobile app 
 
 ## Recent thefocus.ai posts
 
+ - 2026-12-09: [The New Software Primitives](https://labs.thefocus.ai/newsletter/new-software-primitives/)
  - 2026-11-22: [Gemini feels different](https://labs.thefocus.ai/newsletter/gemini-feels-different/)
  - 2026-11-21: [Why Gemini 4 Feels Different From Claude and GPT](https://labs.thefocus.ai/reports/why-gemini-feels-different/)
  - 2026-11-18: [Adapting Qwen 3.8 27B to the π Coding Harness on Apple Silicon](https://labs.thefocus.ai/lab/qwen-3-8-pi-harness/)
@@ -32,7 +33,6 @@ I'm also the cofounder of [Tezlab](https://tezlabapp.com) which is a mobile app 
  - 2026-11-02: [New productive forces. New organizations?](https://labs.thefocus.ai/reports/new-quality-productive-forces/)
  - 2026-09-20: [Jev: Judging, Not Calling Tools](https://labs.thefocus.ai/reports/jev-typed-judgments/)
  - 2026-09-03: [Never Touch the Laptop: Running a Whole Project from Your Phone](https://labs.thefocus.ai/reports/phone-first-cloud-agents/)
- - 2026-08-17: [whichllm: pick a local model that is actually fast](https://labs.thefocus.ai/dispatch/whichllm-speed-fast/)
 
 ## Past
 
@@ -45,8 +45,8 @@ I'm starting a new project in the fall around effectively leveraging AI and AI-e
 ## Recent Focus Repo activity
 
  - 2026-11-12: [The-Focus-AI/.github](https://github.com/The-Focus-AI/.github) - 
- - 2026-12-08: [The-Focus-AI/tui-demos](https://github.com/The-Focus-AI/tui-demos) - Eleven terminal apps built with vercel-labs/tui: components, canvas effects, games, a local Ollama chat and a fractal explorer.
  - 2026-11-10: [The-Focus-AI/umwelten](https://github.com/The-Focus-AI/umwelten) - CLI tool for evaluating and comparing AI models across Google, Ollama, OpenRouter, LM Studio, LlamaBarn, and GitHub Models. Features robust error handling, cost tracking, memory-augmented chat, and dynamic test coverage.
+ - 2026-12-08: [The-Focus-AI/tui-demos](https://github.com/The-Focus-AI/tui-demos) - Eleven terminal apps built with vercel-labs/tui: components, canvas effects, games, a local Ollama chat and a fractal explorer.
  - 2026-12-01: [The-Focus-AI/standards](https://github.com/The-Focus-AI/standards) - The issuing authority for a fleet of agents — numbered, citable standards, guides, notes, decisions and skills, where rendering is the conformance check.
  - 2026-12-06: [The-Focus-AI/harness-bench](https://github.com/The-Focus-AI/harness-bench) - Local workbench for building/tuning llama.cpp (Metal) and benchmarking Hugging Face harness-hub & Qwen4 models across coding agent harnesses (pi, Codex, OpenCode, Claude Code, Hermes)
  - 2026-12-05: [The-Focus-AI/local-model-labs-colab](https://github.com/The-Focus-AI/local-model-labs-colab) - Google Colab CLI on-demand LLM benchmarks & recipes: Qwen4-35B-A3B on T4 (40.2 tok/s), Inkling-2-Mini on L4 (39.2 tok/s, 64K ctx), Inkling-2-Small 594B & GLM-5.3-Flash
