@@ -59,8 +59,8 @@ I'm starting a new project in the fall around effectively leveraging AI and AI-e
 
 ## Recent Repo activity
 
- - 2026-12-05: [wschenk/utv](https://github.com/wschenk/utv) - SCHENK Mk 5 — Weld-free, bolt-together 48V electric UTV (build123d CAD, 36 SendCutSend STEPs, CalculiX FEA, cut sheets, assembly manual & brochure)
  - 2026-09-11: [wschenk/dotfiles](https://github.com/wschenk/dotfiles) - 
+ - 2026-12-05: [wschenk/utv](https://github.com/wschenk/utv) - SCHENK Mk 5 — Weld-free, bolt-together 48V electric UTV (build123d CAD, 36 SendCutSend STEPs, CalculiX FEA, cut sheets, assembly manual & brochure)
  - 2026-07-09: [wschenk/willschenk.com](https://github.com/wschenk/willschenk.com) - My website, which is mainly labnotes of me playing around with things.
  - 2026-08-08: [wschenk/crepusculardiphthong.com](https://github.com/wschenk/crepusculardiphthong.com) - crepusculardiphthong.com
  - 2026-03-18: [wschenk/nvidia-tutorial](https://github.com/wschenk/nvidia-tutorial) - 
